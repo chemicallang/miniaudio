@@ -5,7 +5,7 @@ Chemical bindings for a narrow, static `miniaudio` decode path.
 ## Usage
 
 ```chmod
-import "../miniaudio"
+import "chemicallang/miniaudio"
 ```
 
 ## Example
